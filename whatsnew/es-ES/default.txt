@@ -1,0 +1,2 @@
+- Mejoras de rendimiento
+- Corrección de errores

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="common_retry">Reintentar</string>
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_accept">Aceptar</string>
+    <string name="common_save">Guardar</string>
+    <string name="common_delete">Eliminar</string>
+    <string name="common_edit">Editar</string>
+    <string name="common_close">Cerrar</string>
+    <string name="common_back">Atrás</string>
+    <string name="common_next">Siguiente</string>
+    <string name="common_done">Hecho</string>
+    <string name="common_loading">Cargando…</string>
+    <string name="common_search">Buscar</string>
+    <string name="common_no_results">Sin resultados</string>
+    <string name="common_error_generic">Ha ocurrido un error</string>
+    <string name="common_error_network">Sin conexión a internet</string>
+    <string name="common_error_timeout">La solicitud tardó demasiado</string>
+    <string name="common_error_server">Error del servidor</string>
+    <string name="common_error_unauthorized">Sesión expirada</string>
+    <string name="common_empty_title">Sin elementos</string>
+    <string name="common_empty_description">No hay elementos disponibles en este momento</string>
+
+    <!-- Auth -->
+    <string name="auth_login_title">Inicia sesión para continuar</string>
+    <string name="auth_email_label">Correo electrónico</string>
+    <string name="auth_email_placeholder">ejemplo@correo.com</string>
+    <string name="auth_password_label">Contraseña</string>
+    <string name="auth_password_show">Mostrar contraseña</string>
+    <string name="auth_password_hide">Ocultar contraseña</string>
+    <string name="auth_login_button">Iniciar Sesión</string>
+    <string name="auth_register_button">Crear Cuenta</string>
+    <string name="auth_error_invalid_form">Por favor complete los campos correctamente</string>
+    <string name="auth_forgot_password">¿Olvidaste tu contraseña?</string>
+
+    <!-- Home -->
+    <string name="home_title">Inicio</string>
+    <string name="home_item_description">Descripción del elemento %1$d</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configuración</string>
+    <string name="settings_section_preferences">Preferencias</string>
+    <string name="settings_section_actions">Acciones</string>
+    <string name="settings_dark_mode">Modo oscuro</string>
+    <string name="settings_notifications">Notificaciones</string>
+    <string name="settings_clear_cache">Limpiar caché</string>
+    <string name="settings_logout">Cerrar sesión</string>
+    <string name="settings_version">Versión %1$s</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_system">Sistema</string>
+    <string name="settings_language_spanish">Español</string>
+    <string name="settings_language_english">English</string>
+
+    <!-- DevTools -->
+    <string name="devtools_title">Modo Desarrollador</string>
+    <string name="devtools_section_api_logs">API Logs</string>
+    <string name="devtools_section_notification_logs">Notification Logs</string>
+    <string name="devtools_section_crash_logs">Crash Logs</string>
+    <string name="devtools_section_general_logs">General Logs</string>
+    <string name="devtools_clear_logs">Limpiar logs</string>
+    <string name="devtools_export_logs">Exportar logs</string>
+    <string name="devtools_no_logs">Sin registros disponibles</string>
+    <string name="devtools_environment">Ambiente: %1$s</string>
+    <string name="devtools_base_url">URL Base: %1$s</string>
+    <string name="devtools_device_info">Info del dispositivo</string>
+    <string name="devtools_app_info">Info de la app</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Saltar</string>
+    <string name="onboarding_get_started">Comenzar</string>
+    <string name="onboarding_page1_title">Bienvenido</string>
+    <string name="onboarding_page1_description">Descubre todo lo que puedes hacer con nuestra aplicación</string>
+    <string name="onboarding_page2_title">Rápido y Seguro</string>
+    <string name="onboarding_page2_description">Tus datos están protegidos con la mejor tecnología de seguridad</string>
+    <string name="onboarding_page3_title">¡Todo listo!</string>
+    <string name="onboarding_page3_description">Comienza a usar la app ahora mismo y aprovecha todas sus funcionalidades</string>
+
+    <!-- Connectivity -->
+    <string name="connectivity_offline_banner">Sin conexión a internet</string>
+    <string name="connectivity_back_online">Conexión restablecida</string>
+</resources>

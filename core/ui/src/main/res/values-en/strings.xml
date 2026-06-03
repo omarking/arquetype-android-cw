@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="common_retry">Retry</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_accept">Accept</string>
+    <string name="common_save">Save</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_close">Close</string>
+    <string name="common_back">Back</string>
+    <string name="common_next">Next</string>
+    <string name="common_done">Done</string>
+    <string name="common_loading">Loading…</string>
+    <string name="common_search">Search</string>
+    <string name="common_no_results">No results</string>
+    <string name="common_error_generic">An error occurred</string>
+    <string name="common_error_network">No internet connection</string>
+    <string name="common_error_timeout">Request timed out</string>
+    <string name="common_error_server">Server error</string>
+    <string name="common_error_unauthorized">Session expired</string>
+    <string name="common_empty_title">No items</string>
+    <string name="common_empty_description">No items available at this time</string>
+
+    <!-- Auth -->
+    <string name="auth_login_title">Sign in to continue</string>
+    <string name="auth_email_label">Email</string>
+    <string name="auth_email_placeholder">example@email.com</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_password_show">Show password</string>
+    <string name="auth_password_hide">Hide password</string>
+    <string name="auth_login_button">Sign In</string>
+    <string name="auth_register_button">Create Account</string>
+    <string name="auth_error_invalid_form">Please fill in the fields correctly</string>
+    <string name="auth_forgot_password">Forgot your password?</string>
+
+    <!-- Home -->
+    <string name="home_title">Home</string>
+    <string name="home_item_description">Description of item %1$d</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_preferences">Preferences</string>
+    <string name="settings_section_actions">Actions</string>
+    <string name="settings_dark_mode">Dark mode</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_logout">Log out</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_language_spanish">Español</string>
+    <string name="settings_language_english">English</string>
+
+    <!-- DevTools -->
+    <string name="devtools_title">Developer Mode</string>
+    <string name="devtools_section_api_logs">API Logs</string>
+    <string name="devtools_section_notification_logs">Notification Logs</string>
+    <string name="devtools_section_crash_logs">Crash Logs</string>
+    <string name="devtools_section_general_logs">General Logs</string>
+    <string name="devtools_clear_logs">Clear logs</string>
+    <string name="devtools_export_logs">Export logs</string>
+    <string name="devtools_no_logs">No records available</string>
+    <string name="devtools_environment">Environment: %1$s</string>
+    <string name="devtools_base_url">Base URL: %1$s</string>
+    <string name="devtools_device_info">Device info</string>
+    <string name="devtools_app_info">App info</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_page1_title">Welcome</string>
+    <string name="onboarding_page1_description">Discover everything you can do with our application</string>
+    <string name="onboarding_page2_title">Fast and Secure</string>
+    <string name="onboarding_page2_description">Your data is protected with the best security technology</string>
+    <string name="onboarding_page3_title">All Set!</string>
+    <string name="onboarding_page3_description">Start using the app right now and take advantage of all its features</string>
+
+    <!-- Connectivity -->
+    <string name="connectivity_offline_banner">No internet connection</string>
+    <string name="connectivity_back_online">Connection restored</string>
+</resources>
